@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mira Memory</title>
+</head>
+<body>
+  <h3>Mira Memory Setup</h3>
+
+  <label>User Name:</label>
+  <input type="text" id="userName" placeholder="Your name"><br><br>
+
+  <label>AI Name:</label>
+  <input type="text" id="aiName" placeholder="Mira"><br><br>
+
+  <button id="saveBtn">Save Names</button>
+  <button id="clearMemoryBtn">Clear Conversation Memory</button>
+
+  <hr>
+
+  <!-- This is the new part -->
+  <div id="memoryDisplay" style="white-space: pre-wrap; border: 1px solid #ccc; padding: 10px; height: 200px; overflow-y: auto;">
+    Mira will display past conversation here...
+  </div>
+
+  <textarea id="userInput" placeholder="Type your message here" style="width: 100%; margin-top: 10px;"></textarea>
+  <button id="sendBtn">Send</button>
+
+
+  <script src="popup.js"></script>
+</body>
+</html>
